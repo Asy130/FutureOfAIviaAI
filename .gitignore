@@ -1,0 +1,14 @@
+data/
+*.pkl
+*.pth
+*.csv
+results/
+checkpoints/
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+*.egg-info/
+.vscode/
+.idea/
